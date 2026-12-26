@@ -1,0 +1,3 @@
+order_id,customer_name,city,product,category,quantity,price_per_unit,discount_percent,order_date,delivery_date,payment_mode,order_status,rating,seller_id
+13,Vikram Patil,Mumbai,Mixer Grinder,Appliances,3,14200,2,2025-02-03,2025-02-06,UPI,Delivered,4,NULL
+14,Poonam Khed,Bangalore,Yoga Mat,Fitness,25,12000,0,2025-02-05,2025-02-07,Cash,Delivered,5,NULL
