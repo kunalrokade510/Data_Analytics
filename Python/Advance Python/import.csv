@@ -1,0 +1,7 @@
+order_id,customer_name,city,product,category,quantity,price_per_unit,discount_percent,order_date,delivery_date,payment_mode,order_status,rating,seller_id
+13,Vikram Patil,Mumbai,Mixer Grinder,Appliances,3,14200,2,03-02-2025,06-02-2025,UPI,Delivered,4,NULL
+14,Poonam Khed,Bangalore,Yoga Mat,Fitness,25,12000,0,05-02-2025,07-02-2025,Cash,Delivered,5,NULL
+1,Pooja Khed,Mumbai,Fan,Appliances,5,2000,2,07-02-2025,08-02-2025,Cash,Cancelled,5,NULL
+2,Prerna Khed,Bangalore,Geyser,Appliances,12,5000,4,09-02-2025,09-02-2025,Cash,Cancelled,4,NULL
+3,Poonam Roy,Mumbai,Charger,Appliances,7,750,3,11-02-2025,10-02-2025,UPI,Delivered,3,NULL
+4,Diksha Singh,Bangalore,Mixer Grinder,Appliances,9,2700,1,13-02-2025,11-02-2025,UPI,Delivered,5,NULL
